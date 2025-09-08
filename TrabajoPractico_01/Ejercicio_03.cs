@@ -12,7 +12,8 @@ namespace TrabajoPractico_01
         {
             Console.Clear();
 
-            int var_opc = 0, var_numBuscado = 0, var_acumSuma = 0;
+            int var_opc = 0, var_numBuscado = 0;
+            double var_acumSuma = 0;
             bool bool_cerrarPrograma = false;
             int[] arr_numeros = new int[5];
             string[] arr_menu = {
